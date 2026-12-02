@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad1193333a2876e47906c98818006cd4, type: 3}
+  m_Name: Step
+  m_EditorClassIdentifier: Game::SoundEffect
+  soundClips:
+  - {fileID: 8300000, guid: daf27786865c70b4e910562e0e8bcc5e, type: 3}
+  - {fileID: 8300000, guid: 09f19c91314390a43bdce43f179e61fa, type: 3}
+  - {fileID: 8300000, guid: 945c32c0d9512e446ace9796caff895b, type: 3}
+  - {fileID: 8300000, guid: 5b2c56b4644286b4a83db94269bcb3ba, type: 3}
+  - {fileID: 8300000, guid: e5b493ce10b102b48aaf1ac0eac5231e, type: 3}
+  - {fileID: 8300000, guid: d9364430a512c264fbf929493065384b, type: 3}
+  pitchRange: {x: 1, y: 1.3}
