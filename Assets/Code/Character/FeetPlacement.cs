@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class FootPlacement : MonoBehaviour
+public class FeetPlacement : MonoBehaviour
 {
     [Space]
 	[SerializeField] Animator animator = null;
@@ -39,7 +39,7 @@ public class FootPlacement : MonoBehaviour
 
 	void LateUpdate()
     {
-		// Place foot
+		// Place feet
 		PlaceFootOnGround(leftFootData);
 		PlaceFootOnGround(rightFootData);
 
