@@ -21,7 +21,7 @@ The character has a capsule collider that floats above the ground. It only cover
 
 Because the collider is not touching the ground, the rigidbody has a constraint on vertical position to avoid falling. If the raycast doesn’t detect anything, that constraint is removed, making the player fall normally until a new ground is detected.
 
-![walking_system_gif](https://file.notion.so/f/f/bf744f90-6e75-4b8b-8aa2-12a672ef4ecc/f411d562-f7d9-44d6-b399-93e47f6f083e/WalkingGif.gif?table=block&id=40e39667-5293-80a5-9c99-cf7f26c9d3cf&spaceId=bf744f90-6e75-4b8b-8aa2-12a672ef4ecc&expirationTimestamp=1796580000000&signature=Bl1qljgAmZV04JBcrRzoCx1wCvJLxEe5J0CaB8hX6Mo)
+![walking_system_gif](./READMEResources/WalkingGif.gif)
 
 
 ### Procedural animation
